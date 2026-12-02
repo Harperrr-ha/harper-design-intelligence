@@ -180,6 +180,27 @@ AI accelerates visual execution
     -> future method candidate: an AI workflow that preserves thinking
 ```
 
+
+
+### Personal IP / Independent Creative Practice
+
+```text
+Aesthetic perception + understanding + expression
+    -> Creative Judgment (hypothesis)
+    -> AI production leverage + media distribution leverage
+    -> audience, professional trust, relationships and possible paid demand
+    -> market feedback and continued practice
+    -> independent creative assets
+```
+
+2026-12-02: the earlier design-led positioning now connects to career capital, market discovery and independent creative business. Early platform audience evidence challenges the assumption that the audience is primarily young designers. Reach is not yet evidence of repeatable revenue.
+
+- [Personal IP positioning and December update](05_WORKING_THESES/harper-personal-ip-positioning.md)
+- [AI and judgment](02_INSIGHTS/ai-makes-judgment-more-important-than-tool-mastery.md)
+- [Brand building × market discovery](05_WORKING_THESES/how-does-a-new-brand-find-first-market-traction.md)
+
+Open question: which original content and paid offerings can turn attention into durable trust, professional capital and repeatable income? Working Thesis; no maturity upgrade.
+
 ## Active Real Chains
 
 ```text
